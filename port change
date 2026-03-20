@@ -1,0 +1,7 @@
+PORT=3002 node server.js
+```
+Then open **http://localhost:3002**
+
+**Or in your `.env` file**, change:
+```
+PORT=3002

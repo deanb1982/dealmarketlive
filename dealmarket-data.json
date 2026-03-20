@@ -1,0 +1,724 @@
+{
+  "users": [
+    {
+      "id": "592edf0d-81ca-42e2-95be-66983133f8de",
+      "email": "deanb1982@gmail.com",
+      "password_hash": "$2a$12$9/2OMKsKWDXlZJhFj6oaSuTD1JLjhXRBpZ7fN5wmOBQSJT2O1j.Om",
+      "first_name": "Dean",
+      "last_name": "Battaglia",
+      "phone": "16317088496",
+      "city": "Shirley",
+      "state": "NY",
+      "role": "admin",
+      "created_at": "2026-03-19T22:53:29.720Z",
+      "last_login": "2026-03-20T11:42:56.841Z"
+    },
+    {
+      "id": "a691a3e1-7d0b-4855-bcc4-1a24730cf94c",
+      "email": "alex.demo@icloud.com",
+      "first_name": "Alex",
+      "last_name": "M.",
+      "role": "buyer",
+      "social_provider": "apple",
+      "verified": null,
+      "created_at": "2026-03-20T01:12:03.697Z"
+    },
+    {
+      "id": "b7ad7fbc-fe0a-4a2c-989c-78261ad548ad",
+      "email": "alex.demo@gmail.com",
+      "first_name": "Alex",
+      "last_name": "Morgan",
+      "role": "buyer",
+      "social_provider": "google",
+      "verified": null,
+      "created_at": "2026-03-20T01:26:38.429Z"
+    },
+    {
+      "id": "1736febb-9092-4bde-b229-dc82f5b6392b",
+      "email": "jordan.dealer@gmail.com",
+      "first_name": "Jordan",
+      "last_name": "Rivera",
+      "role": "dealer",
+      "social_provider": "google",
+      "verified": null,
+      "created_at": "2026-03-20T12:13:07.982Z"
+    },
+    {
+      "id": "0187bf37-915c-4ab3-b174-7d53a8ad6827",
+      "email": "alex.buyer@gmail.com",
+      "first_name": "Alex",
+      "last_name": "Morgan",
+      "role": "buyer",
+      "social_provider": "google",
+      "verified": null,
+      "created_at": "2026-03-20T14:01:25.389Z"
+    },
+    {
+      "id": "72cde118-f8d1-4a8e-8cde-b0f5543dcd07",
+      "email": "jordan.sales@gmail.com",
+      "first_name": "Jordan",
+      "last_name": "Rivera",
+      "role": "dealer",
+      "social_provider": "google",
+      "verified": null,
+      "created_at": "2026-03-20T14:31:01.491Z"
+    },
+    {
+      "id": "7071c0f0-7c0e-4672-a03f-309c912ac260",
+      "email": "admin@dealmarket.com",
+      "password_hash": "$2a$12$3.AMqix2snuiS1KLQ9AppOCcjACTgZBaTc4rVs8bi8ffMigaSxV4C",
+      "first_name": "Admin",
+      "last_name": "DealMarket",
+      "role": "admin",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:24.879Z"
+    },
+    {
+      "id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "email": "buyer@test.com",
+      "password_hash": "$2a$12$yvx5S68WQqfch7elR90XtOUagpXVRIYvWKEv58fXm3XUxugcrDXnG",
+      "first_name": "Marcus",
+      "last_name": "T.",
+      "city": "Denver",
+      "state": "CO",
+      "role": "buyer",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.150Z"
+    },
+    {
+      "id": "b6103f6c-2544-4af1-8b0d-6c4e66b2a012",
+      "email": "dealer@test.com",
+      "password_hash": "$2a$12$xbyqr4SUzhNhF9y0G3McGuSw5gprweEiw7dn1eC4Mqsu3MbKOZ3Hi",
+      "first_name": "Jamie",
+      "last_name": "Rivera",
+      "city": "Denver",
+      "state": "CO",
+      "role": "dealer",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.397Z"
+    }
+  ],
+  "dealer_profiles": [
+    {
+      "id": "1fc0b2a3-5786-415d-afa8-a8616b9a1838",
+      "user_id": "b6103f6c-2544-4af1-8b0d-6c4e66b2a012",
+      "dealership_name": "AutoNation Ford Denver",
+      "state_license": "CO-DLR-2024-8821",
+      "salesperson_id": "SP-44291",
+      "city": "Denver",
+      "state": "CO",
+      "verified": null,
+      "first_deal_used": null,
+      "created_at": "2026-03-20T15:19:25.398Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "aba830dc-6b24-4731-9fd4-f8aeae7641d3",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "trim": "XLT",
+      "offer_price": 43500,
+      "msrp": 48200,
+      "location": "Denver, CO",
+      "message": "Ready to buy this week, cash deal no trade-in.",
+      "status": "negotiating",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.398Z"
+    },
+    {
+      "id": "1a9b3ff8-b491-4cd1-bdff-e4fdd4703bc3",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4",
+      "trim": "XLE",
+      "offer_price": 30500,
+      "msrp": 33800,
+      "location": "Austin, TX",
+      "message": "Flexible on color, need XLE minimum package.",
+      "status": "open",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.399Z"
+    },
+    {
+      "id": "56e16686-e1bb-41ca-8588-51a3fab9183d",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Tesla",
+      "model": "Model Y",
+      "trim": "LR AWD",
+      "offer_price": 47000,
+      "msrp": 54000,
+      "location": "San Jose, CA",
+      "message": "Looking for end of quarter deal, financing ready.",
+      "status": "open",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.399Z"
+    },
+    {
+      "id": "56d952e0-1b46-40ca-9bdf-b5099d55a883",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Honda",
+      "model": "Accord",
+      "trim": "Sport",
+      "offer_price": 29800,
+      "msrp": 33500,
+      "location": "Chicago, IL",
+      "message": "Current Honda owner, will transfer loyalty discount.",
+      "status": "open",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.399Z"
+    },
+    {
+      "id": "eb1dbf3f-f513-418a-ae5c-e18835c8e714",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "trim": "LT",
+      "offer_price": 44000,
+      "msrp": 51000,
+      "location": "Dallas, TX",
+      "message": "Prefer dealer within 100 miles of Dallas.",
+      "status": "closed",
+      "verified": null,
+      "created_at": "2026-03-20T15:19:25.399Z"
+    }
+  ],
+  "responses": [
+    {
+      "id": "cd2a0c37-f7ed-49bb-8195-ca2175b0e47b",
+      "post_id": "aba830dc-6b24-4731-9fd4-f8aeae7641d3",
+      "user_id": "b6103f6c-2544-4af1-8b0d-6c4e66b2a012",
+      "dealer_id": "1fc0b2a3-5786-415d-afa8-a8616b9a1838",
+      "role": "dealer",
+      "author_name": "Jamie Rivera",
+      "dealership_name": "AutoNation Ford Denver",
+      "text": "Hey Marcus, we have that exact XLT in Oxford White sitting on the lot. I can do $43,900 out-the-door with our current Ford financing. Stop by or we can do paperwork remotely. When works for you?",
+      "counter_offer": 43900,
+      "created_at": "2026-03-20T15:19:25.400Z"
+    }
+  ],
+  "shared_deals": [
+    {
+      "id": "f6279f71-4fd0-4e88-b681-32610d605b16",
+      "user_id": null,
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150 XLT🏪 Sanderson Ford – Glendale, AZ",
+      "dealership": "DealMarket",
+      "final_price": 1234,
+      "msrp": 43200,
+      "note": null,
+      "created_at": "2026-03-19T18:46:52.430Z"
+    },
+    {
+      "id": "f91216bc-ae55-4c15-bba5-0f591f85b964",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Camry",
+      "dealership": "Toyota of Downtown LA",
+      "final_price": 29800,
+      "msrp": 33000,
+      "note": "3rd visit + end of month = great deal",
+      "created_at": "2026-03-20T15:19:25.401Z"
+    },
+    {
+      "id": "c6a13955-562e-4305-a3a3-17feb38b1273",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "dealership": "Honda World Orange County",
+      "final_price": 31500,
+      "msrp": 36000,
+      "note": "Traded in my old Civic for extra $2k",
+      "created_at": "2026-03-20T15:19:25.401Z"
+    },
+    {
+      "id": "effbb26b-72ed-441d-8454-de70deb846c2",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2023,
+      "make": "Ford",
+      "model": "Mustang",
+      "dealership": "AutoNation Ford Scottsdale",
+      "final_price": 34200,
+      "msrp": 42000,
+      "note": "Demo car, 800 miles, basically new!",
+      "created_at": "2026-03-20T15:19:25.401Z"
+    },
+    {
+      "id": "a1e28921-4bf7-45ed-a442-c75a5f4b3db9",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "dealership": "Hyundai of Seattle",
+      "final_price": 28900,
+      "msrp": 34500,
+      "note": "Loyalty + military discount stacked",
+      "created_at": "2026-03-20T15:19:25.402Z"
+    },
+    {
+      "id": "33d2f056-1c9d-4648-bea1-8750c4b24717",
+      "user_id": "c6cdd00c-f551-40a0-b7e1-451a5fa899bc",
+      "year": 2024,
+      "make": "Kia",
+      "model": "Telluride",
+      "dealership": "Kia of Portland",
+      "final_price": 44000,
+      "msrp": 52000,
+      "note": "Waited 6 months, totally worth it",
+      "created_at": "2026-03-20T15:19:25.402Z"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": 1,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4",
+      "trim": "XLE",
+      "msrp": 32000,
+      "category": "suv"
+    },
+    {
+      "id": 2,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4",
+      "trim": "Limited",
+      "msrp": 38000,
+      "category": "suv"
+    },
+    {
+      "id": 3,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Highlander",
+      "trim": "XLE",
+      "msrp": 46000,
+      "category": "suv"
+    },
+    {
+      "id": 4,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Camry",
+      "trim": "XSE",
+      "msrp": 32000,
+      "category": "sedan"
+    },
+    {
+      "id": 5,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Camry",
+      "trim": "XLE Hybrid",
+      "msrp": 37000,
+      "category": "sedan"
+    },
+    {
+      "id": 6,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tundra",
+      "trim": "SR5",
+      "msrp": 50000,
+      "category": "truck"
+    },
+    {
+      "id": 7,
+      "year": 2024,
+      "make": "Toyota",
+      "model": "GR86",
+      "trim": "Premium",
+      "msrp": 31000,
+      "category": "sport"
+    },
+    {
+      "id": 8,
+      "year": 2024,
+      "make": "Honda",
+      "model": "CR-V",
+      "trim": "Sport",
+      "msrp": 35000,
+      "category": "suv"
+    },
+    {
+      "id": 9,
+      "year": 2024,
+      "make": "Honda",
+      "model": "Pilot",
+      "trim": "EX-L",
+      "msrp": 48000,
+      "category": "suv"
+    },
+    {
+      "id": 10,
+      "year": 2024,
+      "make": "Honda",
+      "model": "Accord",
+      "trim": "Sport",
+      "msrp": 33000,
+      "category": "sedan"
+    },
+    {
+      "id": 11,
+      "year": 2024,
+      "make": "Honda",
+      "model": "Accord",
+      "trim": "Touring",
+      "msrp": 42000,
+      "category": "sedan"
+    },
+    {
+      "id": 12,
+      "year": 2024,
+      "make": "Ford",
+      "model": "Explorer",
+      "trim": "XLT",
+      "msrp": 42000,
+      "category": "suv"
+    },
+    {
+      "id": 13,
+      "year": 2024,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "trim": "Big Bend",
+      "msrp": 34000,
+      "category": "suv"
+    },
+    {
+      "id": 14,
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "trim": "XLT",
+      "msrp": 47000,
+      "category": "truck"
+    },
+    {
+      "id": 15,
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "trim": "Lariat",
+      "msrp": 58000,
+      "category": "truck"
+    },
+    {
+      "id": 16,
+      "year": 2024,
+      "make": "Ford",
+      "model": "Mustang",
+      "trim": "GT",
+      "msrp": 38000,
+      "category": "sport"
+    },
+    {
+      "id": 17,
+      "year": 2024,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "trim": "Select",
+      "msrp": 43000,
+      "category": "ev"
+    },
+    {
+      "id": 18,
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "trim": "LT",
+      "msrp": 32000,
+      "category": "suv"
+    },
+    {
+      "id": 19,
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "trim": "LT",
+      "msrp": 50000,
+      "category": "truck"
+    },
+    {
+      "id": 20,
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "trim": "SS",
+      "msrp": 45000,
+      "category": "sport"
+    },
+    {
+      "id": 21,
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "trim": "1LT",
+      "msrp": 35000,
+      "category": "ev"
+    },
+    {
+      "id": 22,
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "trim": "SEL",
+      "msrp": 34000,
+      "category": "suv"
+    },
+    {
+      "id": 23,
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "trim": "SEL",
+      "msrp": 38000,
+      "category": "suv"
+    },
+    {
+      "id": 24,
+      "year": 2024,
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "trim": "SE",
+      "msrp": 42000,
+      "category": "ev"
+    },
+    {
+      "id": 25,
+      "year": 2024,
+      "make": "Kia",
+      "model": "Sportage",
+      "trim": "EX",
+      "msrp": 33000,
+      "category": "suv"
+    },
+    {
+      "id": 26,
+      "year": 2024,
+      "make": "Kia",
+      "model": "Telluride",
+      "trim": "SX",
+      "msrp": 50000,
+      "category": "suv"
+    },
+    {
+      "id": 27,
+      "year": 2024,
+      "make": "Kia",
+      "model": "EV6",
+      "trim": "Wind",
+      "msrp": 45000,
+      "category": "ev"
+    },
+    {
+      "id": 28,
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-5",
+      "trim": "Carbon Edition",
+      "msrp": 37000,
+      "category": "suv"
+    },
+    {
+      "id": 29,
+      "year": 2024,
+      "make": "Mazda",
+      "model": "MX-5 Miata",
+      "trim": "Club",
+      "msrp": 35000,
+      "category": "sport"
+    },
+    {
+      "id": 30,
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Outback",
+      "trim": "Limited",
+      "msrp": 40000,
+      "category": "suv"
+    },
+    {
+      "id": 31,
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Forester",
+      "trim": "Touring",
+      "msrp": 38000,
+      "category": "suv"
+    },
+    {
+      "id": 32,
+      "year": 2024,
+      "make": "Subaru",
+      "model": "WRX",
+      "trim": "Base",
+      "msrp": 31000,
+      "category": "sport"
+    },
+    {
+      "id": 33,
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Altima",
+      "trim": "SR",
+      "msrp": 30000,
+      "category": "sedan"
+    },
+    {
+      "id": 34,
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Frontier",
+      "trim": "Pro-4X",
+      "msrp": 41000,
+      "category": "truck"
+    },
+    {
+      "id": 35,
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "trim": "SE",
+      "msrp": 25000,
+      "category": "sedan"
+    },
+    {
+      "id": 36,
+      "year": 2024,
+      "make": "Ram",
+      "model": "1500",
+      "trim": "Big Horn",
+      "msrp": 48000,
+      "category": "truck"
+    },
+    {
+      "id": 37,
+      "year": 2024,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "trim": "SLE",
+      "msrp": 52000,
+      "category": "truck"
+    },
+    {
+      "id": 38,
+      "year": 2024,
+      "make": "Tesla",
+      "model": "Model 3",
+      "trim": "Long Range",
+      "msrp": 47000,
+      "category": "ev"
+    },
+    {
+      "id": 39,
+      "year": 2024,
+      "make": "Tesla",
+      "model": "Model Y",
+      "trim": "Long Range",
+      "msrp": 54000,
+      "category": "ev"
+    },
+    {
+      "id": 40,
+      "year": 2024,
+      "make": "Rivian",
+      "model": "R1T",
+      "trim": "Adventure",
+      "msrp": 73000,
+      "category": "ev"
+    },
+    {
+      "id": 41,
+      "year": 2024,
+      "make": "BMW",
+      "model": "3 Series",
+      "trim": "330i",
+      "msrp": 44000,
+      "category": "luxury"
+    },
+    {
+      "id": 42,
+      "year": 2024,
+      "make": "BMW",
+      "model": "5 Series",
+      "trim": "530i",
+      "msrp": 58000,
+      "category": "luxury"
+    },
+    {
+      "id": 43,
+      "year": 2024,
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "trim": "C300",
+      "msrp": 46000,
+      "category": "luxury"
+    },
+    {
+      "id": 44,
+      "year": 2024,
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "trim": "GLE350",
+      "msrp": 67000,
+      "category": "luxury"
+    },
+    {
+      "id": 45,
+      "year": 2024,
+      "make": "Audi",
+      "model": "A4",
+      "trim": "Premium Plus",
+      "msrp": 47000,
+      "category": "luxury"
+    },
+    {
+      "id": 46,
+      "year": 2024,
+      "make": "Audi",
+      "model": "Q5",
+      "trim": "Premium Plus",
+      "msrp": 52000,
+      "category": "luxury"
+    },
+    {
+      "id": 47,
+      "year": 2024,
+      "make": "Lexus",
+      "model": "RX",
+      "trim": "RX350",
+      "msrp": 53000,
+      "category": "luxury"
+    },
+    {
+      "id": 48,
+      "year": 2024,
+      "make": "Lexus",
+      "model": "ES",
+      "trim": "ES350",
+      "msrp": 47000,
+      "category": "luxury"
+    },
+    {
+      "id": 49,
+      "year": 2024,
+      "make": "Dodge",
+      "model": "Challenger",
+      "trim": "R/T",
+      "msrp": 42000,
+      "category": "sport"
+    }
+  ],
+  "_seq": 49
+}
